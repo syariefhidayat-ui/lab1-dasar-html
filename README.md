@@ -20,7 +20,7 @@ menggunakan src = lokasi gambar, width dan height = untuk ukuran gambar
 <br>
 <br>
 # Menambahkan Hyperlink
-menggunakan tag < a >
+menggunakan tag < a > untuk menambahkan hyperlink
 <img width="1366" height="768" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/930a3e8d-3e66-4525-ae43-35f0a359fa49" />
 <br>
 <br>
