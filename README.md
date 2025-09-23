@@ -24,4 +24,14 @@ menggunakan tag < a >
 <img width="1366" height="768" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/930a3e8d-3e66-4525-ae43-35f0a359fa49" />
 <br>
 <br>
-
+# Jawaban Tugas 
+1. Tidak Ada <br>
+2. < p > itu digunakan untuk membuat paragraf baru contohnya = < p >Ini paragraf pertama. < / p >
+< p > Ini paragraf kedua. < / p > dan <br> itu digunakan untuk membuat pindah baris tanpa mengakhiri paragraf contohnya = Ini baris pertama. < br > Ini baris kedua (masih satu paragraf). <br>
+3. alt adalah teks alternatif yang ditampilkan jika gambar gagal dimuat. contohnya = < img src = " logo . png " alt = " Logo Perusahaan " >
+sedangkan title adalah teks tambahan yang muncul sebagai tooltip (ditampilkan saat kursor diarahkan ke gambar). contohnya = < img src = " logo. png " title = " Ini adalah logo resmi " > <br>
+4. Jika kedua atribut diisi dengan angka, gambar bisa terdistorsi (menjadi gepeng atau melebar) jika ukurannya tidak sesuai dengan rasio asli, Sebaiknya hanya salah satu atribut saja yang diisi (misalnya width saja). Browser akan otomatis menyesuaikan atribut lainnya agar gambar tetap proporsional. <br>
+5. _blank itu untuk membuka link di tab baru/jendela baru.
+_self itu untuk membuka link di tab saat ini (default).
+_top itu untuk membuka link di jendela penuh, keluar dari semua frame.
+_parent itu untuk membuka link di frame induk (satu tingkat di atas frame saat ini).
